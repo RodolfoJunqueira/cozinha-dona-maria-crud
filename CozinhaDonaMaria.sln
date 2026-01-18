@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CozinhaDonaMaria", "CozinhaDonaMaria\CozinhaDonaMaria.csproj", "{EEEE2B93-A11B-44BC-8C0D-81A5181F75F8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CozinhaDonaMaria.Model", "CozinhaDonaMaria.Model\CozinhaDonaMaria.Model.csproj", "{1768E30A-DB48-4912-AAF1-0D3645F691BC}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{EEEE2B93-A11B-44BC-8C0D-81A5181F75F8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EEEE2B93-A11B-44BC-8C0D-81A5181F75F8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EEEE2B93-A11B-44BC-8C0D-81A5181F75F8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EEEE2B93-A11B-44BC-8C0D-81A5181F75F8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1768E30A-DB48-4912-AAF1-0D3645F691BC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1768E30A-DB48-4912-AAF1-0D3645F691BC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1768E30A-DB48-4912-AAF1-0D3645F691BC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1768E30A-DB48-4912-AAF1-0D3645F691BC}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {B3521C3B-6DA4-4CFD-A205-A0918039FBF1}
+	EndGlobalSection
+EndGlobal
